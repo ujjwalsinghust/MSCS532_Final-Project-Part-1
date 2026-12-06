@@ -30,7 +30,7 @@ before rerunning if you need to compare machines.
 - benchmark.py: three scenarios, three seeds, five timed repetitions per seed,
   alternating implementation order, warmups, separate memory measurements.
 - plot_results.py: figures based on the summary CSV.
-- results/: raw timings, medians, allocation measurements, environment and logs.
+- results/: raw timings, medians, allocation measurements, environment and actual Mac terminal screenshots.
 
 Points must be two-dimensional integer coordinates and radius a positive
 integer. Duplicate coordinates are separate particles. Outputs are unique
@@ -40,12 +40,12 @@ No periodic boundaries, floating-point geometry, physical forces, GPU or
 parallel execution are implemented.
 
 ## Recorded findings
-The included measurements were produced in a Linux x86_64 execution environment
-using Python 3.12.16, not on the student's Mac. At 4,096 fixed-density points,
-median time fell from 1,028.725 ms to 8.436 ms (121.94x). With all points in one
-cell, time changed from 943.042 ms to 853.574 ms (1.10x), and both methods still
+The included measurements were produced on the student's Mac using Python 3.9.6.
+The runtime reported x86_64 and 14 logical CPUs. At 4,096 fixed-density points,
+median time fell from 1,329.655 ms to 10.967 ms (121.24x). With all points in one
+cell, time changed from 1,459.944 ms to 1,386.824 ms (1.05x), and both methods still
 checked every pair. Traced peak extra allocations at fixed density were
-263,724 bytes for the baseline and 819,404 bytes for the grid.
+263,324 bytes for the baseline and 819,088 bytes for the grid.
 These are sample measurements, not guaranteed performance.
 
 All 13 tests passed. Timings include input validation, snapshots, building the
@@ -59,3 +59,11 @@ hashing and bounded integer arithmetic. Clustering permits O(n^2) behavior.
 Create a repository and upload this folder's contents. Copy the actual repository
 URL into the source-code Word document before submitting it to Blackboard.
 The repository URL has not been created or supplied in this package.
+
+## Evidence provenance
+The two mac_*.png images are actual terminal screenshots supplied by the student.
+Older Linux logs and rendered log images are excluded from this package.
+The environment.json run_label is an inherited hard-coded string in benchmark.py,
+not a detected machine identity. Use its python, platform, machine and cpu_count
+fields with the terminal screenshots. The original environment record and source
+hashes are preserved without alteration.
