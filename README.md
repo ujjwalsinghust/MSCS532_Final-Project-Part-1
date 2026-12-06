@@ -39,31 +39,4 @@ set, but not necessarily the same order. Inputs are not mutated.
 No periodic boundaries, floating-point geometry, physical forces, GPU or
 parallel execution are implemented.
 
-## Recorded findings
-The included measurements were produced on the student's Mac using Python 3.9.6.
-The runtime reported x86_64 and 14 logical CPUs. At 4,096 fixed-density points,
-median time fell from 1,329.655 ms to 10.967 ms (121.24x). With all points in one
-cell, time changed from 1,459.944 ms to 1,386.824 ms (1.05x), and both methods still
-checked every pair. Traced peak extra allocations at fixed density were
-263,324 bytes for the baseline and 819,088 bytes for the grid.
-These are sample measurements, not guaranteed performance.
 
-All 13 tests passed. Timings include input validation, snapshots, building the
-index, and consuming all output. Generation is excluded. Each median pools 15
-samples over three seeded inputs. Memory uses one separate seed-532 run per
-method and excludes preallocated input. It is not whole-process RSS.
-Expected grid cost is O(n + C), where C is the candidate count, under ordinary
-hashing and bounded integer arithmetic. Clustering permits O(n^2) behavior.
-
-## GitHub submission
-Create a repository and upload this folder's contents. Copy the actual repository
-URL into the source-code Word document before submitting it to Blackboard.
-The repository URL has not been created or supplied in this package.
-
-## Evidence provenance
-The two mac_*.png images are actual terminal screenshots supplied by the student.
-Older Linux logs and rendered log images are excluded from this package.
-The environment.json run_label is an inherited hard-coded string in benchmark.py,
-not a detected machine identity. Use its python, platform, machine and cpu_count
-fields with the terminal screenshots. The original environment record and source
-hashes are preserved without alteration.
