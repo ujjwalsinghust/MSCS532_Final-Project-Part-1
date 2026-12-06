@@ -1,10 +1,4 @@
-"""Reproducible end-to-end benchmark. No third-party packages required.
 
-Three seeds, one warm-up per implementation and five alternating timed
-pairs per fixture. Every call rebuilds the index, validates/snapshots input,
-and consumes the complete output. Generation/verification are untimed.
-Memory is measured separately with the input already allocated.
-"""
 import argparse
 import csv
 import gc
