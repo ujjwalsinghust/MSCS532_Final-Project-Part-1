@@ -1,11 +1,4 @@
-"""Exact 2-D integer-radius neighbor search, Python 3.9+.
 
-Technique: spatial grouping eliminates irrelevant candidate comparisons.
-Inspired by the unnecessary-traversal example in Azad et al. (2023),
-https://doi.org/10.1109/MSR59073.2023.00037. This is an independent
-radius-search prototype, not a reproduction of OpenFOAM's collision model.
-No periodic boundaries, force evaluation, parallelism, or floating inputs.
-"""
 from collections import defaultdict
 
 
