@@ -1,0 +1,11 @@
+Three seeds, five timed pairs per seed; full index build included.
+fixed_density  n=  256 brute=    3.322 ms grid=    0.429 ms speedup=   7.75x verified
+fixed_density  n= 1024 brute=   56.664 ms grid=    1.888 ms speedup=  30.02x verified
+fixed_density  n= 4096 brute= 1028.725 ms grid=    8.436 ms speedup= 121.94x verified
+fixed_area     n=  256 brute=    3.241 ms grid=    0.346 ms speedup=   9.37x verified
+fixed_area     n= 1024 brute=   55.337 ms grid=    1.853 ms speedup=  29.87x verified
+fixed_area     n= 4096 brute=  896.502 ms grid=   13.214 ms speedup=  67.85x verified
+clustered      n=  256 brute=    3.393 ms grid=    3.551 ms speedup=   0.96x verified
+clustered      n= 1024 brute=   58.597 ms grid=   54.109 ms speedup=   1.08x verified
+clustered      n= 4096 brute=  943.042 ms grid=  853.574 ms speedup=   1.10x verified
+Results saved in /workspace/scratch/6f329962f524/hpc_project/results

@@ -1,0 +1,27 @@
+{
+  "python": "3.9.6 (v3.9.6:db3ff76da1, Jun 28 2021, 11:49:53) \n[Clang 6.0 (clang-600.0.57)]",
+  "platform": "macOS-10.16-x86_64-i386-64bit",
+  "machine": "x86_64",
+  "cpu_count": 14,
+  "run_label": "Execution environment benchmark; not the student Mac",
+  "seeds": [
+    532,
+    533,
+    534
+  ],
+  "repeats": 5,
+  "warmups": 1,
+  "radius": 8,
+  "sizes": [
+    256,
+    1024,
+    4096
+  ],
+  "clock": "perf_counter_ns",
+  "gc_enabled": true,
+  "hashes": {
+    "neighbors.py": "c759b0302ddec44607ac7ceefaffc9ff5c8352113669031556a116562d1c73a4",
+    "benchmark.py": "e344bf5e98b30588c3377cc6d89416746e8e70ee058b8474e8afc7269dbb3f4a",
+    "test_neighbors.py": "4d87d8c9a053d9c6739b202c35b0669b77d8d2f27e6b277363e292fcef65d286"
+  }
+}

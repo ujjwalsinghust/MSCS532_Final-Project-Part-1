@@ -1,0 +1,18 @@
+test_adjacent_and_diagonal_cells (test_neighbors.NeighborTests.test_adjacent_and_diagonal_cells) ... ok
+test_candidate_diagnostic (test_neighbors.NeighborTests.test_candidate_diagnostic) ... ok
+test_duplicates (test_neighbors.NeighborTests.test_duplicates) ... ok
+test_empty_and_singleton (test_neighbors.NeighborTests.test_empty_and_singleton) ... ok
+test_exact_cutoff (test_neighbors.NeighborTests.test_exact_cutoff) ... ok
+test_input_preserved (test_neighbors.NeighborTests.test_input_preserved) ... ok
+test_invalid_method (test_neighbors.NeighborTests.test_invalid_method) ... ok
+test_invalid_points (test_neighbors.NeighborTests.test_invalid_points) ... ok
+test_invalid_radius (test_neighbors.NeighborTests.test_invalid_radius) ... ok
+test_large_integer_exactness (test_neighbors.NeighborTests.test_large_integer_exactness) ... ok
+test_negative_coordinates (test_neighbors.NeighborTests.test_negative_coordinates) ... ok
+test_seeded_pair_sets (test_neighbors.NeighborTests.test_seeded_pair_sets) ... ok
+test_sparse_stress (test_neighbors.NeighborTests.test_sparse_stress) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.477s
+
+OK
